@@ -20,6 +20,9 @@ can be labelled paper-comparable only when it uses them unchanged.
 - [Additions beyond the paper](Additions-beyond-the-paper): every place Lifecycle
   deviates from or extends the published method, what each change does, and why.
 
+- [Engineering journal](Engineering-Journal): dated obstacles met while building Lifecycle,
+  the evidence for each, and the commit that resolved it.
+
 ## Status
 
 The engine runs the paper's loop against a live model and records digest-bound evidence
